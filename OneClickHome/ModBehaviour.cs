@@ -121,7 +121,7 @@ namespace OneClickHome
 
         private void BackToHome()
         {
-            SLog.Log("回家了");
+            // SLog.Log("回家了");
             // SLog.Log(MultiSceneCore.ActiveSubSceneID);
             // NotifyEvacuated();
 
