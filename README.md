@@ -1,7 +1,7 @@
 # OneClickHome
 鸭科夫 一键回家 mod
 
-![preview.png](Mods%2FOneClickHome%2Fpreview.png)
+![preview.png](Mods/OneClickHome/preview.png)
 
 
 ## 功能
