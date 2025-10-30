@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<Nullable>enable</Nullable>
+		<IsMac Condition="'$([System.Runtime.InteropServices.RuntimeInformation]::IsOSPlatform($([System.Runtime.InteropServices.OSPlatform]::OSX)))'">true</IsMac>
+
+		<!-- For Windows users, please fill the folder path which contains Duckov.exe below -->
+		<!-- Windows 用户请在下面这行填写你的鸭科夫安装路径（包含 Duckov.exe 的目录），这样编译器就能找到相关的 dll 文件 -->
+		<DuckovPath>G:\SteamLibrary\steamapps\common\Escape from Duckov</DuckovPath>
+
+<!--		&lt;!&ndash; For Mac users, please fill the folder path which contains Duckov.app below &ndash;&gt;-->
+<!--		&lt;!&ndash; Mac 用户请在下面这行填写你的鸭科夫安装路径（s包含 Duckov.app 的目录）&ndash;&gt;-->
+<!--		<DuckovPath Condition="'$(IsMac)'">/Users/Somebody/Library/Application Support/Steam/steamapps/common/Escape from Duckov</DuckovPath>-->
+
+		<SubPath>\Duckov_Data\Managed\</SubPath>
+<!--		<SubPath Condition="'$(IsMac)'">/Duckov.app/Contents/Resources/Data/Managed/</SubPath>-->
+
+	</PropertyGroup>
+	<ItemGroup>
+		<Reference Include="$(DuckovPath)$(SubPath)TeamSoda.*"/>
+		<Reference Include="$(DuckovPath)$(SubPath)ItemStatsSystem.dll"/>
+		<Reference Include="$(DuckovPath)$(SubPath)Unity*"/>
+		<Reference Include="Eflatun.SceneReference">
+		  <HintPath>G:\SteamLibrary\steamapps\common\Escape from Duckov\Duckov_Data\Managed\Eflatun.SceneReference.dll</HintPath>
+		</Reference>
+		<Reference Include="FMODUnity">
+		  <HintPath>G:\SteamLibrary\steamapps\common\Escape from Duckov\Duckov_Data\Managed\FMODUnity.dll</HintPath>
+		</Reference>
+		<Reference Include="UniTask">
+		  <HintPath>G:\SteamLibrary\steamapps\common\Escape from Duckov\Duckov_Data\Managed\UniTask.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+</Project>
